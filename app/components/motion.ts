@@ -1,4 +1,4 @@
-import type { Variants } from "framer-motion";
+import type { TargetAndTransition, Variants } from "framer-motion";
 
 const smoothEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -46,21 +46,21 @@ export const revealSoft: Variants = {
   },
 };
 
-export const floatLoop = {
+export const floatLoop: TargetAndTransition = {
   y: [0, -12, 0],
   transition: {
     duration: 7,
     repeat: Infinity,
-    ease: "easeInOut",
+    ease: smoothEase,
   },
 };
 
-export const pulseGlow = {
+export const pulseGlow: TargetAndTransition = {
   opacity: [0.35, 0.75, 0.35],
   scale: [0.98, 1.03, 0.98],
   transition: {
     duration: 4,
     repeat: Infinity,
-    ease: "easeInOut",
+    ease: smoothEase,
   },
 };
